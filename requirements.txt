@@ -1,0 +1,7 @@
+torch>=1.7.0
+ultralytics>=8.0.0
+numpy
+matplotlib
+opencv-python
+tqdm
+shutil
